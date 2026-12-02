@@ -175,9 +175,9 @@
     /* About */
     .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 80px); align-items: center; }
     .about-media { position: relative; }
-    .about-big { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 18px; }
+    .about-big { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 18px; }
     .about-small {
-      position: absolute; right: -16px; bottom: -24px; width: 42%; aspect-ratio: 1;
+      position: absolute; right: -16px; bottom: -24px; width: 42%; height: auto; aspect-ratio: 1;
       object-fit: cover; border-radius: 14px; border: 6px solid var(--paper-2);
     }
     .about-copy h2 { font-size: clamp(30px, 3.6vw, 44px); }
